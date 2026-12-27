@@ -1,6 +1,6 @@
 # Hi, I'm Irán
 
-I'm a Computer Systems Engineering student in Ensenada, Mexico, and I work in the systems department at MD International. I build web apps and AI projects, mostly with Python and Vue.
+I'm a Computer Systems Engineer in Ensenada, Mexico, and I work in the systems department at MD International. I build web apps and AI projects, mostly with Python and Vue.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
